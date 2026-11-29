@@ -40,7 +40,7 @@ Publicado 2026-11-28 «¿El músculo se convierte en grasa?»: YouTube https://w
 Nota 2026-11-29: borrador creado (TikTok + YouTube), pendiente de «publica». Vídeo de 18 s. Cifras de vídeos anteriores no leídas: leerlas cuesta 5 créditos por llamada y solo se gastan en la voz (quedan 21).
 
 ### Resumen semanal (23-29 nov 2026)
-- Vídeos hechos: 11 (24 nov - 29 nov). Con voz: 4. Sin voz: 5 (más 2 subidos a mano por el dueño).
+- Vídeos de la semana: unos 11 (24-29 nov). Con voz: 5. Sin voz: 4. Otros 2 («Cómo sale Pechuga…» y «Pechuga cuando ve que hoy toca pierna») sin fila propia.
 - Formatos: situación del gym (pierna, móvil en la máquina), «gente normal vs. yo», tendencias (#BicepHeart, «energía para el día de pecho»), enseñar (error en sentadilla, mito músculo/grasa, drop set vs. superserie).
 - Cifras: solo tenemos las que dio el dueño el 25/11. Mejor vídeo: «Cómo entra Pechuga al gym» (YouTube 1.386 vistas, 14 me gusta). TikTok casi a cero (3, 0 y 24 vistas). YouTube funciona mucho mejor por ahora.
 - Regla del calendario (por debajo de la media 3 veces seguidas → se deja; por encima 2 veces → se repite): NO se puede aplicar esta semana porque no hay cifras de los vídeos del 26 al 29. Hace falta que el dueño pase las vistas, o gastar créditos en leerlas cuando se renueven (24 dic).
