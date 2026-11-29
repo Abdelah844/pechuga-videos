@@ -36,3 +36,12 @@ Nota 2026-11-27 (2º vídeo): borrador creado (TikTok + YouTube), pendiente de �
 | 2026-11-28 | Mito: ¿el músculo se convierte en grasa? (no: son tejidos distintos; vitonica.com y maldita.es) | Enseñar (mito con humor) | Sí (Antonio, 14 créditos voz + 7 montaje = 21; quedan 21) | - | - | - | - |
 Nota 2026-11-28: borrador creado (TikTok + YouTube), pendiente de «publica». Vídeo de 25 s (la voz salió más larga de lo previsto). Cifras de vídeos anteriores no leídas: leerlas cuesta 5 créditos por llamada y solo se gastan en la voz. Ojo: con 21 créditos no llega para la voz del 5 dic (hacen falta 40) hasta que se renueven el 24 dic.
 Publicado 2026-11-28 «¿El músculo se convierte en grasa?»: YouTube https://www.youtube.com/watch?v=MbF6I7Jla4U · TikTok https://www.tiktok.com/@pechuga_gym/video/7713269095327599905
+| 2026-11-29 | Drop set vs. superserie (drop set: mismo ejercicio bajando el peso sin descansar; superserie: dos ejercicios seguidos sin descansar) — del calendario | Enseñar («X vs. Y» con humor) | No (ritmo propio ffmpeg, 0 créditos) | - | - | - | - |
+Nota 2026-11-29: borrador creado (TikTok + YouTube), pendiente de «publica». Vídeo de 18 s. Cifras de vídeos anteriores no leídas: leerlas cuesta 5 créditos por llamada y solo se gastan en la voz (quedan 21).
+
+### Resumen semanal (23-29 nov 2026)
+- Vídeos hechos: 11 (24 nov - 29 nov). Con voz: 4. Sin voz: 5 (más 2 subidos a mano por el dueño).
+- Formatos: situación del gym (pierna, móvil en la máquina), «gente normal vs. yo», tendencias (#BicepHeart, «energía para el día de pecho»), enseñar (error en sentadilla, mito músculo/grasa, drop set vs. superserie).
+- Cifras: solo tenemos las que dio el dueño el 25/11. Mejor vídeo: «Cómo entra Pechuga al gym» (YouTube 1.386 vistas, 14 me gusta). TikTok casi a cero (3, 0 y 24 vistas). YouTube funciona mucho mejor por ahora.
+- Regla del calendario (por debajo de la media 3 veces seguidas → se deja; por encima 2 veces → se repite): NO se puede aplicar esta semana porque no hay cifras de los vídeos del 26 al 29. Hace falta que el dueño pase las vistas, o gastar créditos en leerlas cuando se renueven (24 dic).
+- Única pista: «gente normal vs. yo» superó la media 1 vez (una más y se repite; el 2 dic toca «Gente normal vs. Pechuga: press banca»).
