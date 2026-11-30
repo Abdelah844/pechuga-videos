@@ -45,3 +45,5 @@ Nota 2026-11-29: borrador creado (TikTok + YouTube), pendiente de «publica». V
 - Cifras: solo tenemos las que dio el dueño el 25/11. Mejor vídeo: «Cómo entra Pechuga al gym» (YouTube 1.386 vistas, 14 me gusta). TikTok casi a cero (3, 0 y 24 vistas). YouTube funciona mucho mejor por ahora.
 - Regla del calendario (por debajo de la media 3 veces seguidas → se deja; por encima 2 veces → se repite): NO se puede aplicar esta semana porque no hay cifras de los vídeos del 26 al 29. Hace falta que el dueño pase las vistas, o gastar créditos en leerlas cuando se renueven (24 dic).
 - Única pista: «gente normal vs. yo» superó la media 1 vez (una más y se repite; el 2 dic toca «Gente normal vs. Pechuga: press banca»).
+| 2026-11-30 | 4 tipos de gente en el gym (el del móvil, el que grita, el que graba, el que no recoge; gracia: Pechuga es los 4) — del calendario | Participación («Comenta tu número») | No (ritmo propio ffmpeg, 0 créditos) | - | - | - | - |
+Nota 2026-11-30: borrador creado (TikTok + YouTube), pendiente de «publica». Vídeo de 18 s. Cifras de vídeos anteriores no leídas: leerlas cuesta créditos y solo se gastan en la voz (quedan 21).
