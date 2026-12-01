@@ -47,3 +47,5 @@ Nota 2026-11-29: borrador creado (TikTok + YouTube), pendiente de «publica». V
 - Única pista: «gente normal vs. yo» superó la media 1 vez (una más y se repite; el 2 dic toca «Gente normal vs. Pechuga: press banca»).
 | 2026-11-30 | 4 tipos de gente en el gym (el del móvil, el que grita, el que graba, el que no recoge; gracia: Pechuga es los 4) — del calendario | Participación («Comenta tu número») | No (ritmo propio ffmpeg, 0 créditos) | - | - | - | - |
 Nota 2026-11-30: borrador creado (TikTok + YouTube), pendiente de «publica». Vídeo de 18 s. Cifras de vídeos anteriores no leídas: leerlas cuesta créditos y solo se gastan en la voz (quedan 21).
+| 2026-12-01 | Mito: ¿sudar más quema más grasa? (no: el sudor sirve para enfriarte; lo que pierdes es agua y vuelve al beber; fuentes maldita.es y vitonica.com) — del calendario | Enseñar (mito con humor: 3 sudaderas + báscula) | No (ritmo propio ffmpeg, 0 créditos) | - | - | - | - |
+Nota 2026-12-01: borrador creado (TikTok + YouTube), pendiente de «publica». Vídeo de 19 s. Cifras de vídeos anteriores no leídas: leerlas cuesta créditos y solo se gastan en la voz (quedan 21).
