@@ -29,3 +29,6 @@ ffmpeg -f concat -safe 0 -i lista.txt -c copy video_final.mp4
 
 - Vertical 1080x1920, 30 fps.
 - Textos grandes arriba, lejos de la parte de abajo y de la derecha (ahí TikTok pone sus botones).
+
+## Portada de los vídeos (2 dic 2026)
+TikTok usa el primer fotograma como portada. El primer fotograma NUNCA puede llevar destello blanco ni estar vacío: tiene que verse Pechuga y el título. Usar `flash()` de `video_2026-11-29.py` (ya no blanquea el fotograma 0).

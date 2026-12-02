@@ -26,8 +26,10 @@ def titulo(img, frase, color=(255, 255, 255), tam=80, y=Y_TITULO):
 
 
 def flash(img, i):
-    if i < 2:
-        img = Image.blend(img, Image.new("RGB", img.size, (255, 255, 255)), 0.7 if i == 0 else 0.35)
+    # El fotograma 0 va SIN destello: TikTok lo usa de portada y saldría blanquecina.
+    # El destello va en los fotogramas 1 y 2 (sigue marcando el cambio de escena).
+    if i in (1, 2):
+        img = Image.blend(img, Image.new("RGB", img.size, (255, 255, 255)), 0.6 if i == 1 else 0.3)
     return img
 
 
