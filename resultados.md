@@ -53,3 +53,8 @@ Publicado 2026-12-01 «¿Sudar más quema más grasa?»: YouTube https://www.you
 | 2026-12-02 | Gente normal vs. Pechuga: press banca (foco, humo y grito… para levantar solo la barra de 20 kg) — del calendario | Compartidos («¿Tú cuál eres?») | No (ritmo propio ffmpeg, 0 créditos) | - | - | - | - |
 Nota 2026-12-02: vídeo YA HECHO a mano en el chat (15 s). La tarea diaria NO debe hacer otro hoy. Regla del dueño: solo 1 vídeo al día, y se le enseña antes de publicar.
 Publicado 2026-12-02 «Así hace press banca Pechuga»: YouTube https://www.youtube.com/watch?v=i-Ti8102wfU · TikTok https://www.tiktok.com/@pechuga_gym/video/7714696457164524833 (postId 703eccdd-47f9-46e8-9e40-7b790520deda). Hoy NO hacer más vídeos.
+
+### Vistas en TikTok (captura del dueño, 2 dic 2026 15:32)
+- 5 excusas para no hacer pierna: 800 · Mi energía para PIERNA 1%: 444 · Cuando ve que hoy toca pierna: 417 · POV 20 min esperando el banco: 403 · Sudaderas (1 dic): 211 · Deja el gym 1 semana: 193 · Press banca (2 dic, ~1 h): 190 · Error en sentadilla: 170 · Cómo entra la gente normal: 44 · Cuando ve que hoy toca pierna (copia antigua): 9
+- Media aprox.: 300. Lo que más funciona: tema PIERNA y situaciones del gym (POV). Por encima de la media: pierna (x3) y POV → repetir.
+- Problema visto: la portada de varios vídeos sale blanquecina porque el primer fotograma lleva el destello blanco (flash).
