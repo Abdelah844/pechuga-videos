@@ -82,3 +82,4 @@ Nota 2026-12-06: el calendario pedía «Pechuga responde #1», pero NO se pudier
   - Mito (sudar) y «gente normal vs. Pechuga» (press banca): 1 vez por debajo cada uno. Aún no llegan a 3 → se siguen haciendo.
   - Resto de formatos de la semana: sin cifras, no se puede aplicar la regla.
 - Para la próxima semana: el dueño puede pasar una captura con las vistas (gratis) para poder aplicar la regla bien.
+Publicado 2026-12-06 «Pechuga pasa 1 hora en el gym… ¿cuánto entrena de verdad?» (con voz de Antonio): YouTube https://www.youtube.com/watch?v=Yi-ctqR7BOA · TikTok https://www.tiktok.com/@pechuga_gym/video/7716229699432746273 (postId b2373b86-a83e-43db-867f-5c24c236ae61). Hoy NO hacer más vídeos.
