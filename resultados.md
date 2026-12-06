@@ -70,3 +70,15 @@ Nota 2026-12-05: VÍDEO YA HECHO el 4 dic en el chat (20 s). La tarea diaria del
 Nota 2026-12-04 (extra): el dueño pidió este vídeo y eligió publicarlo HOY como 2.º vídeo del día. Borrador creado (TikTok + YouTube), postId 613fbe5a-643b-4f3a-b020-375cca7defcf, pendiente de «publica». Vídeo de 17 s (videos/notas.mp4). Cifras de vídeos anteriores no leídas (quedan 21 créditos).
 Publicado 2026-12-04 (extra) «Las notas de Pechuga»: YouTube https://www.youtube.com/watch?v=eVdH4oMMosk · TikTok https://www.tiktok.com/@pechuga_gym/video/7715533558030273825 (postId 613fbe5a-643b-4f3a-b020-375cca7defcf). Hoy NO hacer más vídeos.
 Publicado 2026-12-05 «Hipertrofia vs. fuerza: ¿qué entrenas tú?»: YouTube https://www.youtube.com/watch?v=TB_dE0iHFvA · TikTok https://www.tiktok.com/@pechuga_gym/video/7715827384259333415 (postId 064a4bab-25cb-4ce2-bea3-7b724fe5ed02; TikTok falló el 1.er intento y salió al 2.º). Hoy NO hacer más vídeos.
+| 2026-12-06 | Pechuga y el espejo: «1 hora en el gym, ¿cuántos minutos entrena?» (A 60 / B 30 / C 10 → respuesta: 4 minutos; el resto, mirándose al espejo; el espejo se empaña: «¡NO VEO MI PECHUGA!») — en lugar de «Pechuga responde #1» | Situación (formato «Adivina», «¿Acertaste? ¿A, B o C?») | No (ritmo propio ffmpeg, 0 créditos) | - | - | - | - |
+Nota 2026-12-06: el calendario pedía «Pechuga responde #1», pero NO se pudieron leer comentarios: vidIQ tiene 1 crédito y leer comentarios cuesta 5. Por eso se hizo una situación del gym (como dice la tarea). Borrador creado (TikTok + YouTube), postId b2373b86-a83e-43db-867f-5c24c236ae61, pendiente de «publica». Vídeo de 17,5 s. Cifras de vídeos anteriores no leídas (1 crédito; se renuevan el 24 dic). Si el dueño pasa un comentario real, «Pechuga responde #1» puede ir otro día.
+
+### Resumen semanal (30 nov - 6 dic 2026)
+- Vídeos de la semana: 8 (30 nov, 1, 2, 3, 4, 4 extra, 5 y 6 dic). Con voz: 1 (5 dic, voz de ElevenLabs hecha por el dueño, 0 créditos). Sin voz: 7.
+- Tipos: enseñar 3 (sudar/grasa, brazo, hipertrofia vs. fuerza), situación 3 (press banca, notas, espejo), participación 2 (4 tipos de gente, votación espalda/brazo).
+- Cifras: solo hay las vistas de TikTok que dio el dueño el 2 dic (media aprox. 300). De esta semana solo salen ahí «Sudaderas» (211) y «Press banca» (190, con ~1 h de vida). Del 3 al 6 dic no hay cifras: vidIQ tiene 1 crédito y leerlas cuesta 5.
+- Regla del calendario (por debajo de la media 3 veces seguidas → se deja; por encima 2 veces → se repite):
+  - Tema PIERNA y POV de situación: por encima de la media varias veces (ver lista del 2 dic) → se repite. Ojo: el calendario evita poner siempre pierna, así que mejor situaciones del gym de otros temas.
+  - Mito (sudar) y «gente normal vs. Pechuga» (press banca): 1 vez por debajo cada uno. Aún no llegan a 3 → se siguen haciendo.
+  - Resto de formatos de la semana: sin cifras, no se puede aplicar la regla.
+- Para la próxima semana: el dueño puede pasar una captura con las vistas (gratis) para poder aplicar la regla bien.
