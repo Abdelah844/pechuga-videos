@@ -19,7 +19,7 @@ Hashtags: #shorts #gym #gimnasio + #humorgym (situación), #consejosgym (enseña
 | 6 dic | Pechuga responde #1 | Pechuga responde a vuestros comentarios | Comentario elegido | Comentario / respuesta con humor | Comentarios |
 | 7 dic | Error en el press banca | El error de Pechuga en el press banca 😬 | «DEJA de hacer esto» | Carga de más y rebota la barra / bajar controlado / «¿Tú lo haces?» | Suscriptores |
 | 8 dic | El del móvil en la máquina | POV: quieres la máquina 📱 | «Lleva 20 minutos ahí» | Pechuga espera, envejece, le sale barba / «¿Os pasa?» | Compartidos |
-| 9 dic | ¿Cuántas series hago? | ¿Cuántas series necesitas? Pechuga te lo dice | «Pechuga hacía 40 series de bíceps» | El exceso / para empezar, unas 10 series por músculo a la semana / «¿Cuántas haces?» | Suscriptores |
+| 9 dic (voz) | ¿Cuántas series hago? | ¿Cuántas series necesitas? Pechuga te lo dice | «Pechuga hacía 40 series de bíceps» | El exceso / para empezar, unas 10 series por músculo a la semana / «¿Cuántas haces?» | Suscriptores |
 | 10 dic | Curl martillo vs. curl normal | Curl martillo vs. curl de bíceps 💪 | «¿Cuál hace el brazo más ancho?» | Dos agarres / el martillo trabaja más antebrazo y braquial / «¿Cuál haces?» | Suscriptores |
 | 11 dic | Primera semana de gym | Tu primera semana en el gym vs. Pechuga | «Día 1 en el gimnasio:» | Persona perdida / Pechuga con confianza falsa / «¿Cómo fue tu primer día?» | Compartidos |
 | 12 dic (voz) | Mito: abdominales para quitar tripa | ¿Los abdominales quitan la tripa? 🤔 | «Pechuga hace 1.000 abdominales al día» | No se quema grasa solo de una zona / dieta y constancia / «¿Lo sabías?» | Suscriptores |
@@ -39,3 +39,10 @@ Hashtags: #shorts #gym #gimnasio + #humorgym (situación), #consejosgym (enseña
 | 26 dic | Después de Navidad | La gente normal vs. Pechuga después de Navidad | «Volviendo al gym el 26:» | Persona normal / Pechuga rodando / «¿Cuántos kilos?» | Compartidos |
 | 27 dic | Propósitos de año nuevo | Pechuga en enero vs. en febrero 📅 | «Enero: "¡Este año sí!"» | Enero motivado / febrero en el sofá / «¿Cuánto aguantas tú?» | Compartidos |
 | 28 dic | Tú decides: el reto de enero | Elige el reto de enero de Pechuga | «Pechuga tiene un reto para enero» | Tres retos / «Vota y síguelo en enero» | Seguidores |
+
+Nota 2026-12-08: el dueño pidió que el vídeo del 9 dic lleve VOZ. vidIQ solo tiene 1 crédito (la voz cuesta unos 40), así que la voz la genera el dueño GRATIS en ElevenLabs («Antonio») con este texto y la deja en audio/2026-12-09.mp3 (o la adjunta en el chat). Si el audio está, montar el vídeo con esa voz (como el 5 y el 6 dic). Si no está, hacerlo sin voz y avisar al dueño. Texto (una frase por escena):
+1. Pechuga hacía cuarenta series de bíceps. ¿Adivinas cuántas necesitas?
+2. Serie treinta y nueve… y ya no levanta ni el móvil.
+3. Más series no es más músculo. El músculo crece cuando descansas.
+4. Para empezar, unas diez series por músculo a la semana, en dos días.
+5. ¿Cuántas haces tú? Dímelo en comentarios.
