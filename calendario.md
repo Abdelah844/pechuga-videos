@@ -46,3 +46,10 @@ Nota 2026-12-08: el dueño pidió que el vídeo del 9 dic lleve VOZ. vidIQ solo 
 3. Más series no es más músculo. El músculo crece cuando descansas.
 4. Para empezar, unas diez series por músculo a la semana, en dos días.
 5. ¿Cuántas haces tú? Dímelo en comentarios.
+
+Nota 2026-12-10: el dueño pidió VOZ para el vídeo del 10 dic (ya hecho sin voz, borrador ef11ebc3…). La genera él GRATIS en ElevenLabs («Antonio») y la deja en audio/2026-12-10.mp3 (o la adjunta en el chat). Con el audio, rehacer el vídeo con voz (acelerada a 1,25x, como el 9 dic) y cambiar el vídeo del MISMO borrador. Texto (una frase por escena):
+1. ¿Qué hace el brazo más ancho? ¿Curl normal o curl martillo?
+2. Curl normal: palma hacia arriba. Trabaja más el bíceps.
+3. Curl martillo… así no, Pechuga. Palma hacia dentro: más braquial y antebrazo.
+4. El truco: el braquial está debajo del bíceps y lo empuja hacia fuera.
+5. ¿La respuesta? Los dos. ¿Cuál haces tú, A o B?
