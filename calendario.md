@@ -23,7 +23,8 @@ Hashtags: #shorts #gym #gimnasio + #humorgym (situación), #consejosgym (enseña
 | 10 dic | Curl martillo vs. curl normal | Curl martillo vs. curl de bíceps 💪 | «¿Cuál hace el brazo más ancho?» | Dos agarres / el martillo trabaja más antebrazo y braquial / «¿Cuál haces?» | Suscriptores |
 | 11 dic | Primera semana de gym | Tu primera semana en el gym vs. Pechuga | «Día 1 en el gimnasio:» | Persona perdida / Pechuga con confianza falsa / «¿Cómo fue tu primer día?» | Compartidos |
 | 12 dic (voz) | Mito: abdominales para quitar tripa | ¿Los abdominales quitan la tripa? 🤔 | «Pechuga hace 1.000 abdominales al día» | No se quema grasa solo de una zona / dieta y constancia / «¿Lo sabías?» | Suscriptores |
-| 13 dic | Primera dominada | Pechuga intenta su primera dominada 💀 | «Primera dominada de Pechuga:» | Intento fallido exagerado / «¿Cuántas haces tú?» | Comentarios |
+| 13 dic | Ectomorfo, mesomorfo y endomorfo (cambio pedido por el dueño el 12 dic) | ¿Ectomorfo, mesomorfo o endomorfo? 🤔 Pechuga lo explica | «¿Qué tipo de cuerpo tienes?» | Los 3 tipos con Pechuga (delgado / musculoso / más ancho) / giro: casi todos somos una MEZCLA y el cuerpo cambia con entreno y comida; ser «ecto» no te impide ganar músculo / «¿Cuál crees que eres?» | Comentarios |
+| 29 dic | Primera dominada (movido desde el 13 dic) | Pechuga intenta su primera dominada 💀 | «Primera dominada de Pechuga:» | Intento fallido exagerado / «¿Cuántas haces tú?» | Comentarios |
 | 14 dic | Pechuga responde #2 | Pechuga responde #2 | Comentario elegido | Comentario / respuesta | Comentarios |
 | 15 dic | El que no recoge los discos | El que no recoge los discos 😤 | «Barra cargada. Nadie a la vista.» | Pechuga detective / «Etiqueta a uno así» | Compartidos |
 | 16 dic | ¿Hay que calentar? | ¿Calentar o ir directo? 🥵 | «Pechuga nunca calienta» | Primera serie fatal / calentar prepara el cuerpo y rindes mejor / «¿Tú calientas?» | Suscriptores |
@@ -60,3 +61,5 @@ Nota 2026-12-12: el vídeo del 12 dic iba con VOZ, pero vidIQ tiene 1 crédito (
 3. No quemas grasa solo de una zona. El cuerpo la quita de todo.
 4. Lo que sí funciona: comer bien, moverte más y constancia. Los abdominales, para hacerlos fuertes.
 5. La respuesta es no. ¿Lo sabías? Dímelo en comentarios.
+
+Nota 2026-12-12: el dueño pidió que el siguiente vídeo (13 dic) sea de ectomorfo, mesomorfo y endomorfo. «Primera dominada» pasa al 29 dic. Consejo correcto: son 3 formas de describir el cuerpo (Sheldon, años 40), no 3 tipos cerrados. Casi todo el mundo es una mezcla, y la forma cambia con el entreno y la comida. Ser «ectomorfo» no impide ganar músculo: entrenar con constancia, comer suficiente (también proteína) y dormir sirve para todos. Fuentes: fitgeneration.es/tipos-de-cuerpo y vitonica.com (somatotipos).
