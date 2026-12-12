@@ -53,3 +53,10 @@ Nota 2026-12-10: el dueño pidió VOZ para el vídeo del 10 dic (ya hecho sin vo
 3. Curl martillo… así no, Pechuga. Palma hacia dentro: más braquial y antebrazo.
 4. El truco: el braquial está debajo del bíceps y lo empuja hacia fuera.
 5. ¿La respuesta? Los dos. ¿Cuál haces tú, A o B?
+
+Nota 2026-12-12: el vídeo del 12 dic iba con VOZ, pero vidIQ tiene 1 crédito (hacen falta unos 40). Se hizo sin voz (borrador 73052cbb…). Si el dueño genera la voz GRATIS en ElevenLabs («Antonio») y la deja en audio/2026-12-12.mp3 (o la adjunta en el chat), rehacer el vídeo con voz (acelerada a 1,25x) en el MISMO borrador. Texto (una frase por escena):
+1. Pechuga hace mil abdominales al día. ¿Adiós tripa? ¿Sí o no?
+2. Día treinta. Treinta mil abdominales… y la tripa, igual.
+3. No quemas grasa solo de una zona. El cuerpo la quita de todo.
+4. Lo que sí funciona: comer bien, moverte más y constancia. Los abdominales, para hacerlos fuertes.
+5. La respuesta es no. ¿Lo sabías? Dímelo en comentarios.
