@@ -24,7 +24,6 @@ Hashtags: #shorts #gym #gimnasio + #humorgym (situación), #consejosgym (enseña
 | 11 dic | Primera semana de gym | Tu primera semana en el gym vs. Pechuga | «Día 1 en el gimnasio:» | Persona perdida / Pechuga con confianza falsa / «¿Cómo fue tu primer día?» | Compartidos |
 | 12 dic (voz) | Mito: abdominales para quitar tripa | ¿Los abdominales quitan la tripa? 🤔 | «Pechuga hace 1.000 abdominales al día» | No se quema grasa solo de una zona / dieta y constancia / «¿Lo sabías?» | Suscriptores |
 | 13 dic | Ectomorfo, mesomorfo y endomorfo (cambio pedido por el dueño el 12 dic) | ¿Ectomorfo, mesomorfo o endomorfo? 🤔 Pechuga lo explica | «¿Qué tipo de cuerpo tienes?» | Los 3 tipos con Pechuga (delgado / musculoso / más ancho) / giro: casi todos somos una MEZCLA y el cuerpo cambia con entreno y comida; ser «ecto» no te impide ganar músculo / «¿Cuál crees que eres?» | Comentarios |
-| 29 dic | Primera dominada (movido desde el 13 dic) | Pechuga intenta su primera dominada 💀 | «Primera dominada de Pechuga:» | Intento fallido exagerado / «¿Cuántas haces tú?» | Comentarios |
 | 14 dic | Pechuga responde #2 | Pechuga responde #2 | Comentario elegido | Comentario / respuesta | Comentarios |
 | 15 dic | El que no recoge los discos | El que no recoge los discos 😤 | «Barra cargada. Nadie a la vista.» | Pechuga detective / «Etiqueta a uno así» | Compartidos |
 | 16 dic | ¿Hay que calentar? | ¿Calentar o ir directo? 🥵 | «Pechuga nunca calienta» | Primera serie fatal / calentar prepara el cuerpo y rindes mejor / «¿Tú calientas?» | Suscriptores |
@@ -40,6 +39,7 @@ Hashtags: #shorts #gym #gimnasio + #humorgym (situación), #consejosgym (enseña
 | 26 dic | Después de Navidad | La gente normal vs. Pechuga después de Navidad | «Volviendo al gym el 26:» | Persona normal / Pechuga rodando / «¿Cuántos kilos?» | Compartidos |
 | 27 dic | Propósitos de año nuevo | Pechuga en enero vs. en febrero 📅 | «Enero: "¡Este año sí!"» | Enero motivado / febrero en el sofá / «¿Cuánto aguantas tú?» | Compartidos |
 | 28 dic | Tú decides: el reto de enero | Elige el reto de enero de Pechuga | «Pechuga tiene un reto para enero» | Tres retos / «Vota y síguelo en enero» | Seguidores |
+| 29 dic | Primera dominada (movido desde el 13 dic) | Pechuga intenta su primera dominada 💀 | «Primera dominada de Pechuga:» | Intento fallido exagerado / «¿Cuántas haces tú?» | Comentarios |
 
 Nota 2026-12-08: el dueño pidió que el vídeo del 9 dic lleve VOZ. vidIQ solo tiene 1 crédito (la voz cuesta unos 40), así que la voz la genera el dueño GRATIS en ElevenLabs («Antonio») con este texto y la deja en audio/2026-12-09.mp3 (o la adjunta en el chat). Si el audio está, montar el vídeo con esa voz (como el 5 y el 6 dic). Si no está, hacerlo sin voz y avisar al dueño. Texto (una frase por escena):
 1. Pechuga hacía cuarenta series de bíceps. ¿Adivinas cuántas necesitas?
