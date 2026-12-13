@@ -1,4 +1,4 @@
-# Vídeo 2026-12-13: "¿Ectomorfo, mesomorfo o endomorfo? 🤔 Pechuga lo explica" (SIN voz). Tipo: participación + enseñar.
+# Vídeo 2026-12-13: "¿Ectomorfo, mesomorfo o endomorfo? 🤔 Pechuga lo explica" CON voz (ElevenLabs «Antonio», hecha por el dueño, 1,25x). Tipo: participación + enseñar.
 # Del calendario (13 dic, pedido por el dueño). Fuentes: fitgeneration.es/tipos-de-cuerpo y vitonica.com (somatotipos).
 # Formato «Adivina» + lista con contador: «¿Qué tipo de cuerpo tiene Pechuga?» A) Ecto / B) Meso / C) Endo.
 #   1. Gancho: «¿Qué tipo de cuerpo tienes?» + «¿Y Pechuga?» A / B / C.
@@ -9,7 +9,7 @@
 #      Respuesta: Pechuga es ¡LOS 3! (pecho de meso, patas de ecto, tripa de endo).
 #      Pregunta encima: «¿Cuál crees que eres? A, B o C». Bucle: vuelve la pregunta del principio.
 #   python3 video_2026-12-13.py prueba   -> guarda una imagen por escena en prueba/
-#   python3 video_2026-12-13.py          -> crea videos/2026-12-13.mp4 (ritmo propio + «ding»)
+#   python3 video_2026-12-13.py          -> crea videos/2026-12-13.mp4 (voz + ritmo bajito + «ding»)
 import math, os, subprocess, sys
 from PIL import ImageDraw
 import personaje as P
@@ -20,6 +20,8 @@ v29 = import_module("video_2026-11-29")  # cartel, flash y el ritmo
 cartel, flash, ritmo = v29.cartel, v29.flash, v29.ritmo
 
 SALIDA = "videos/2026-12-13.mp4"
+AUDIO = "audio/2026-12-13.mp3"
+VEL = 1.25  # aceleración de la voz
 Y = 330
 AZUL = (40, 120, 220)
 VERDE = (60, 160, 70)
@@ -98,11 +100,11 @@ def escena2(i):  # 1/3 ectomorfo
     d = ImageDraw.Draw(img)
     contador(d, 1)
     cartel(d, 480, Y + 20, "A) ECTOMORFO", AZUL)
-    if t < 1.8:
+    if t < 3.5:
         texto(img, "Delgado. Le cuesta ganar peso", Y + 100, tam=60)
         plato(d, 790, 1350, t)
         pegar(img, ECTO_MIEDO if int(t * 3) % 2 else ECTO, CX - 60, BASE, S)
-        if t > 0.8:
+        if t > 1.6:
             cartel(d, 790, 1180, "Come… y nada", GRIS)
     else:
         texto(img, "¿Puede ganar músculo?", Y + 100, tam=62)
@@ -137,13 +139,13 @@ def escena4(i):  # 3/3 endomorfo
     cartel(d, 480, Y + 20, "C) ENDOMORFO", MORADO)
     texto(img, "Más ancho. Guarda grasa con más facilidad", Y + 100, tam=62)
     turron(d, 790, 1300)
-    pegar(img, ENDO_MIEDO if t > 1.8 else ENDO, CX - 60, BASE, S)
-    if t > 1.8:
+    pegar(img, ENDO_MIEDO if t > 3.2 else ENDO, CX - 60, BASE, S)
+    if t > 3.2:
         cartel(d, 480, Y + 330, "«Es diciembre, no cuenta»", GRIS)
     return flash(img, i)
 
 
-GIRO = 2.4  # segundo de la escena 5 en el que sale la respuesta
+GIRO = 4.9  # segundo de la escena 5 en el que sale la respuesta
 
 
 def escena5(i):  # giro + respuesta + pregunta encima. Bucle con la pregunta del principio
@@ -154,7 +156,7 @@ def escena5(i):  # giro + respuesta + pregunta encima. Bucle con la pregunta del
         texto(img, "Pero ojo:", Y - 10, tam=74, color=P.AMARILLO)
         cartel(d, 480, Y + 130, "Casi todos somos", AZUL)
         cartel(d, 480, Y + 245, "una MEZCLA", AZUL)
-        if t > 0.9:
+        if t > 2.4:
             cartel(d, 480, Y + 360, "y el cuerpo CAMBIA", VERDE)
             cartel(d, 480, Y + 475, "con entreno y comida", VERDE)
         pegar(img, DUDA, CX, BASE, S)
@@ -172,27 +174,33 @@ def escena5(i):  # giro + respuesta + pregunta encima. Bucle con la pregunta del
     if t > GIRO + 1.1:
         d.line([320, 1580, 520, 1560], fill=P.AMARILLO, width=12)
         cartel(d, 720, 1560, "Patas: ECTO", AZUL)
-    if t > GIRO + 1.7:
+    if t > GIRO + 1.5:
         texto(img, "¿Cuál crees que eres?", Y + 250, tam=66, color=P.AMARILLO)
         texto(img, "¿A, B o C?", Y + 340, tam=66, color=P.AMARILLO)
     return flash(img, i)
 
 
-ESCENAS = [(escena1, 3.0), (escena2, 3.8), (escena3, 3.0), (escena4, 3.4), (escena5, 6.0)]
-DING = 3.0 + 3.8 + 3.0 + 3.4 + GIRO  # segundo del vídeo del «¡LOS 3!»
+# Cortes en las pausas de la voz (segundos ya a 1,25x). Fin de la voz: unos 26,4 s.
+CORTES = [0, 4.10, 10.70, 14.05, 18.80, 27.0]
+FUNCIONES = [escena1, escena2, escena3, escena4, escena5]
+ESCENAS = [(f, CORTES[k + 1] - CORTES[k]) for k, f in enumerate(FUNCIONES)]
+DING = CORTES[4] + GIRO  # segundo del vídeo del «¡LOS 3!»
 
 
 def audio(total, ruta):
     """Ritmo propio + «ding» de sorpresa hecho con ffmpeg (sin música con derechos)."""
     ritmo(total, "tmp_ritmo.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", AUDIO, "-af", f"atempo={VEL},volume=1.6,apad",
+                    "-t", str(total), "tmp_voz.wav"], check=True)
     expr = "0.6*sin(2*PI*880*t)*exp(-6*t)+0.4*sin(2*PI*1320*t)*exp(-8*t)"
     ms = int(DING * 1000)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "tmp_ritmo.wav",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "tmp_ritmo.wav", "-i", "tmp_voz.wav",
                     "-f", "lavfi", "-t", "0.8", "-i", f"aevalsrc={expr}:s=44100",
-                    "-filter_complex", f"[0:a]volume=0.5[r];[1:a]adelay={ms}|{ms},volume=0.7,apad[b];"
-                    "[r][b]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                    "-filter_complex", f"[0:a]volume=0.18[r];[2:a]adelay={ms}|{ms},volume=0.4,apad[b];"
+                    "[1:a][r][b]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
                     "-map", "[a]", "-ac", "2", ruta], check=True)
     os.remove("tmp_ritmo.wav")
+    os.remove("tmp_voz.wav")
 
 
 if __name__ == "__main__":
@@ -206,15 +214,15 @@ if __name__ == "__main__":
         ESCENAS[4][0](int(1.5 * FPS)).convert("RGB").save("prueba/5a.png")
         sys.exit()
     os.makedirs("videos", exist_ok=True)
-    total = sum(d for _, d in ESCENAS)
+    total = CORTES[-1]
     audio(total, "tmp_audio.wav")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "tmp_audio.wav",
                           "-c:v", "libx264", "-crf", "21", "-preset", "veryfast", "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", SALIDA],
                          stdin=subprocess.PIPE)
-    for fn, dur in ESCENAS:
-        for i in range(int(round(dur * FPS))):
+    for k, (fn, dur) in enumerate(ESCENAS):
+        for i in range(int(round(CORTES[k + 1] * FPS)) - int(round(CORTES[k] * FPS))):
             p.stdin.write(fn(i).convert("RGB").tobytes())
     p.stdin.close()
     p.wait()
