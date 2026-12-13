@@ -63,3 +63,10 @@ Nota 2026-12-12: el vídeo del 12 dic iba con VOZ, pero vidIQ tiene 1 crédito (
 5. La respuesta es no. ¿Lo sabías? Dímelo en comentarios.
 
 Nota 2026-12-12: el dueño pidió que el siguiente vídeo (13 dic) sea de ectomorfo, mesomorfo y endomorfo. «Primera dominada» pasa al 29 dic. Consejo correcto: son 3 formas de describir el cuerpo (Sheldon, años 40), no 3 tipos cerrados. Casi todo el mundo es una mezcla, y la forma cambia con el entreno y la comida. Ser «ectomorfo» no impide ganar músculo: entrenar con constancia, comer suficiente (también proteína) y dormir sirve para todos. Fuentes: fitgeneration.es/tipos-de-cuerpo y vitonica.com (somatotipos).
+
+Nota 2026-12-13: el dueño pidió el guion del vídeo del 13 dic (hecho sin voz, borrador 38901210…). Si genera la voz GRATIS en ElevenLabs («Antonio») y la deja en audio/2026-12-13.mp3 (o la adjunta en el chat), rehacer el vídeo con voz (acelerada a 1,25x) en el MISMO borrador. Texto (una frase por escena):
+1. ¿Qué tipo de cuerpo tienes? ¿Y Pechuga? ¿A, B o C?
+2. Ectomorfo: delgado, le cuesta ganar peso. Pero sí puede ganar músculo: entrena, come y duerme.
+3. Mesomorfo: gana músculo con más facilidad.
+4. Endomorfo: guarda grasa con más facilidad. «Es diciembre, no cuenta».
+5. Pero ojo: casi todos somos una mezcla, y el cuerpo cambia con el entreno y la comida. ¿Pechuga? ¡Los tres! ¿Y tú cuál crees que eres?
