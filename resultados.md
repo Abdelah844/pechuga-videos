@@ -111,3 +111,4 @@ Nota 2026-12-13: borrador creado (TikTok + YouTube), postId 38901210-b289-4948-b
 - Cifras: NO hay ninguna de esta semana. vidIQ tiene 1 crédito y leer cifras cuesta 5 por llamada (se renuevan el 24 dic). No se inventan.
 - Regla del calendario (por debajo de la media 3 veces seguidas → se deja; por encima 2 veces → se repite): NO se puede aplicar esta semana sin cifras. Lo último que sabemos (captura del 2 dic): pierna y POV de situación por encima de la media.
 - Para aplicarla bien: que el dueño pase una captura con las vistas de TikTok y YouTube (gratis), o leerlas cuando se renueven los créditos el 24 dic.
+Publicado 2026-12-13 «¿Ectomorfo, mesomorfo o endomorfo?» (con voz de Antonio): YouTube https://www.youtube.com/watch?v=yu_MssmCVfI · TikTok https://www.tiktok.com/@pechuga_gym/video/7719055367824477479 (postId 38901210-b289-4948-b1e4-47eb061fca10). Hoy NO hacer más vídeos. Mañana (14 dic): «Pechuga responde #2».
