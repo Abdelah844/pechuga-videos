@@ -70,3 +70,5 @@ Nota 2026-12-13: el dueño pidió el guion del vídeo del 13 dic (hecho sin voz,
 3. Mesomorfo: gana músculo con más facilidad.
 4. Endomorfo: guarda grasa con más facilidad. «Es diciembre, no cuenta».
 5. Pero ojo: casi todos somos una mezcla, y el cuerpo cambia con el entreno y la comida. ¿Pechuga? ¡Los tres! ¿Y tú cuál crees que eres?
+
+Nota 2026-12-18: el dueño decidió publicar 3 vídeos a la semana (lunes, miércoles y viernes), no uno al día. La tarea programada ya no usa la fila de la fecha de hoy: usa la fila MÁS ANTIGUA sin hacer, salvo que haya una fecha especial (Navidad, Nochebuena…) antes del próximo vídeo. Las filas de fechas especiales que ya pasaron se saltan. «Mañana» en los vídeos pasa a ser «en el próximo vídeo». El resumen semanal va los viernes. Próximo vídeo: lunes 21 dic.
