@@ -1,6 +1,5 @@
 # Vídeo 2026-12-18: "¿Cardio o pesas? El resultado" (SIN voz). Tipo: participación (resultado) + enseñar.
-# No se pudieron leer los votos del 17 dic (vidIQ: 1 crédito, leer comentarios cuesta 5),
-# así que NO decimos que ganó por votos: Pechuga «no sabe contar votos» y tira una moneda.
+# Votos del 17 dic en YouTube (captura del dueño, 18 dic): 1 A y 1 B. EMPATE: decide una moneda.
 #   1. Gancho: «El resultado…» Pechuga tira una moneda: A) CARDIO / B) PESAS. ¿Qué sale?
 #   2. Sale A = CARDIO. Pechuga feliz: «¡Me libré de PIERNA!»
 #   3. Cinta, minuto 1: suda y le tiemblan las patas: «¿Por qué me arden las patas?»
@@ -21,7 +20,7 @@ cartel, flash, ritmo = v29.cartel, v29.flash, v29.ritmo
 v17 = import_module("video_2026-12-17")
 cinta, lineas_velocidad, espejo = v17.cinta, v17.lineas_velocidad, v17.espejo
 
-SALIDA = "videos/2026-12-18.mp4"
+SALIDA = "videos/2026-12-18b.mp4"  # versión con «¡EMPATE!» (votos de YouTube: 1 A, 1 B)
 Y = 330
 AZUL = (40, 120, 220)
 VERDE = (60, 160, 70)
@@ -55,7 +54,7 @@ def escena1(i):  # gancho
     texto(img, "¿Cardio o pesas?", Y - 90, tam=66)
     texto(img, "EL RESULTADO", Y - 5, tam=84, color=P.AMARILLO)
     ab(d, Y + 140)
-    texto(img, "Pechuga no sabe contar votos…", Y + 260, tam=48)
+    texto(img, "¡EMPATE! 1 voto A · 1 voto B", Y + 260, tam=52)
     if t > 1.2:
         texto(img, "¡Tira una MONEDA!", Y + 340, tam=64, color=P.AMARILLO)
     alto = 0 if t < 1.2 else 260 * math.sin(min(1, (t - 1.2) / 1.8) * math.pi)
