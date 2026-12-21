@@ -143,17 +143,19 @@ def escena3(i):  # 2/3 cordero
     return flash(img, i)
 
 
-DING = 3.2 + 3.0 + 3.0 + 1.5
+GIRO4 = 1.5  # segundo de la escena 4 en que sale «Turrón = sobre todo AZÚCAR»
+BUCLE5 = 3.4  # segundo de la escena 5 en que llega otro plato
+DING = 3.2 + 3.0 + 3.0 + GIRO4
 
 
 def escena4(i):  # 3/3 turrón -> giro
     t = i / FPS
-    tiembla = 10 * math.sin(t * 50) if t > 1.5 else 0
-    img, d = base_escena(t, P4 if t < 1.5 else P4_MIEDO, dx=tiembla)
+    tiembla = 10 * math.sin(t * 50) if t > GIRO4 else 0
+    img, d = base_escena(t, P4 if t < GIRO4 else P4_MIEDO, dx=tiembla)
     contador(d, 3)
     cartel(d, 540, Y - 30, "TURRÓN", (180, 140, 60))
     texto(img, "«Lleva almendra… ¡PROTEÍNA!»", Y + 80, tam=62, color=P.AMARILLO)
-    if t > 1.5:
+    if t > GIRO4:
         cartel(d, 480, Y + 300, "Turrón = sobre todo AZÚCAR", P.ROJO)
         texto(img, "«¡¿QUÉ?!»", Y + 400, tam=80)
     turron(d, 760, MESA_Y - 50)
@@ -168,8 +170,8 @@ def escena5(i):  # respuesta + consejo + pregunta + bucle
     texto(img, "No la mesa entera.", Y + 130, tam=48)
     if t > 1.6:
         cartel(d, 480, Y + 290, "¿Quién más? Comenta «YO»", VERDE)
-    if t > 3.4:  # bucle: llega otro plato
-        x = 1200 - min(1, (t - 3.4) / 0.6) * 720
+    if t > BUCLE5:  # bucle: llega otro plato
+        x = 1200 - min(1, (t - BUCLE5) / 0.6) * 720
         langostinos(d, x, MESA_Y - 10, 5)
         texto(img, "«¿Otro poquito?»", Y + 420, tam=60, color=P.AMARILLO)
     return flash(img, i)
