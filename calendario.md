@@ -72,3 +72,10 @@ Nota 2026-12-13: el dueño pidió el guion del vídeo del 13 dic (hecho sin voz,
 5. Pero ojo: casi todos somos una mezcla, y el cuerpo cambia con el entreno y la comida. ¿Pechuga? ¡Los tres! ¿Y tú cuál crees que eres?
 
 Nota 2026-12-18: el dueño decidió publicar 3 vídeos a la semana (lunes, miércoles y viernes), no uno al día. La tarea programada ya no usa la fila de la fecha de hoy: usa la fila MÁS ANTIGUA sin hacer, salvo que haya una fecha especial (Navidad, Nochebuena…) antes del próximo vídeo. Las filas de fechas especiales que ya pasaron se saltan. «Mañana» en los vídeos pasa a ser «en el próximo vídeo». El resumen semanal va los viernes. Próximo vídeo: lunes 21 dic.
+
+Nota 2026-12-21: el dueño pidió el guion del vídeo del 21 dic (cena de Navidad, hecho sin voz, borrador 79eea20f…). Si genera la voz GRATIS en ElevenLabs («Antonio») y la deja en audio/2026-12-21.mp3 (o la adjunta en el chat), rehacer el vídeo con voz (acelerada a 1,25x) en el MISMO borrador. Texto (una frase por escena):
+1. Cena de Navidad. «Tranquilos, estoy en volumen». ¿Cuántos platos se come Pechuga? ¿A, B o C?
+2. Uno: langostinos. «Es proteína».
+3. Dos: cordero. «Más proteína».
+4. Tres: turrón. «Lleva almendra… ¡proteína!». Pechuga, el turrón es sobre todo azúcar.
+5. ¡Todos! Y repite. Volumen es comer un poco más de lo que gastas, no la mesa entera. ¿Quién más? Comenta «yo».
