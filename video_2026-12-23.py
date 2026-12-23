@@ -160,19 +160,25 @@ def escena2(i):  # 1/3 drama
     return flash(img, i)
 
 
+CONSEJO3 = 1.5  # segundo de la escena 3 en que sale el consejo
+DESCANSO3 = 2.3  # segundo de la escena 3 en que sale «Descansar…» y le vuelve el pecho
+IDEA4 = 1.4     # segundo de la escena 4 en que ve los regalos
+
+
 def escena3(i):  # 2/3 se encoge -> consejo
     t = i / FPS
     img = CALLE.copy()
     d = ImageDraw.Draw(img)
     k = min(len(ENCOGE) - 1, int(t / 1.4 * len(ENCOGE)))
-    pegar(img, ENCOGE[k], 600, BASE, 0.8)
+    pegar(img, ENCOGE[k] if t < DESCANSO3 else ORGULLO, 600, BASE, 0.8)
     nieve(d, t)
     contador(d, 2)
     texto(img, "Fase 2:", Y - 70, tam=58, color=P.AMARILLO)
     texto(img, "«¡Se me ENCOGE!»", Y + 10, tam=70)
-    if t > 1.5:
+    if t > CONSEJO3:
         cartel(d, 540, Y + 170, "Tranquilo: 1 día sin gym", VERDE)
         cartel(d, 540, Y + 285, "NO te quita músculo", VERDE)
+    if t > DESCANSO3:
         texto(img, "Descansar también ayuda a crecer", Y + 380, tam=46)
     return flash(img, i)
 
@@ -183,12 +189,12 @@ def escena4(i):  # 3/3 en casa: ve los regalos
     d = ImageDraw.Draw(img)
     regalo(d, 330, SUELO - 50, P.ROJO, P.AMARILLO, 0.8)
     regalo(d, 470, SUELO - 50, AZUL, "white", 0.8)
-    pj = NORMAL if t < 1.4 else ORGULLO
+    pj = NORMAL if t < IDEA4 else ORGULLO
     pegar(img, pj, 740, BASE, 0.72)
     contador(d, 3)
     texto(img, "Fase 3: en casa…", Y - 40, tam=62, color=P.AMARILLO)
     texto(img, "Pero entonces… ve los REGALOS", Y + 70, tam=62)
-    if t > 1.4:  # brillo de idea
+    if t > IDEA4:  # brillo de idea
         for a in range(8):
             ang = a * math.pi / 4 + t * 2
             x, y = 400 + 110 * math.cos(ang), SUELO - 60 + 110 * math.sin(ang)
