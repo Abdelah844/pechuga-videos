@@ -79,3 +79,10 @@ Nota 2026-12-21: el dueño pidió el guion del vídeo del 21 dic (cena de Navida
 3. Dos: cordero. «Más proteína».
 4. Tres: turrón. «Lleva almendra… ¡proteína!». Pechuga, el turrón es sobre todo azúcar.
 5. ¡Todos! Y repite. Volumen es comer un poco más de lo que gastas, no la mesa entera. ¿Quién más? Comenta «yo».
+
+Nota 2026-12-23: el dueño pidió el guion del vídeo del 23 dic (gym cerrado en Nochebuena, hecho sin voz, borrador 72fd7b1a…). Si genera la voz GRATIS en ElevenLabs («Antonio») y la deja en audio/2026-12-23.mp3 (o la adjunta en el chat), rehacer el vídeo con voz (acelerada a 1,25x) en el MISMO borrador. Texto (una frase por escena):
+1. Nochebuena. Pechuga va al gym y… cerrado por festivo. ¿Qué hace? ¿A, B o C?
+2. Fase uno: el drama. «¿¡Y mi pecho!?»
+3. Fase dos: «¡Se me encoge!». Tranquilo, Pechuga: un día sin gym no te quita músculo. Descansar también ayuda a crecer.
+4. Fase tres: en casa… ve los regalos.
+5. ¡La C! Entrena igual: curl de regalos. ¿Entrenáis en Nochebuena? ¿Sí o no? … ¿Veinticinco? Cerrado. ¡Nooo!
