@@ -230,7 +230,7 @@ def audio(total, ruta):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "tmp_ritmo.wav",
                     "-f", "lavfi", "-t", "0.8", "-i", f"aevalsrc={ding}:s=44100",
                     "-f", "lavfi", "-t", "0.6", "-i", f"aevalsrc={pum}:s=44100",
-                    "-filter_complex", f"[0:a]volume=0.5[r];[1:a]adelay={md}|{md},volume=0.8,apad[b];"
+                    "-filter_complex", f"[0:a]volume={0.5 if SALIDA.endswith('25.mp4') else 0.2}[r];[1:a]adelay={md}|{md},volume=0.8,apad[b];"
                     f"[2:a]adelay={mp}|{mp},volume=1.0,apad[c];"
                     "[r][b][c]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
                     "-map", "[a]", "-ac", "2", ruta], check=True)
@@ -246,6 +246,14 @@ if __name__ == "__main__":
         escena3(int(1.6 * FPS)).convert("RGB").save("prueba/3a.png")
         escena5(int(2.0 * FPS)).convert("RGB").save("prueba/5a.png")
         sys.exit()
+    if len(sys.argv) > 1 and sys.argv[1] == "voz":
+        # Versión CON voz (vidIQ «Antonio», 5 líneas): cada escena dura lo que su línea de voz.
+        # La voz se añade luego con vidiq_compose; aquí solo va el ritmo bajito + «pum» + «ding».
+        SALIDA = "videos/2026-12-25b.mp4"
+        ESCENAS = [(escena1, 6.03), (escena2, 3.63), (escena3, 3.00), (escena4, 9.09), (escena5, 7.33)]
+        BUCLE5 = 5.0
+        DING = 6.03 + 3.63 + 3.00 + 9.09
+        PUM = 6.03 + 3.63 + PUM3
     os.makedirs("videos", exist_ok=True)
     total = sum(d for _, d in ESCENAS)
     audio(total, "tmp_audio.wav")
