@@ -117,7 +117,7 @@ def escena3(i):  # día 4: no se puede mover
     t = i / FPS
     img = FONDO.copy()
     d = ImageDraw.Draw(img)
-    calendario(d, "ENERO", marcas=(1, 2, 3), cruces=(4,) if t > 1.2 else ())
+    calendario(d, "ENERO", marcas=(1, 2, 3), cruces=(4,) if t > CRUZ3 else ())
     sx = 9 * math.sin(t * 60)  # tiembla
     pegar(img, MIEDO, 330 + sx, BASE, 0.8)
     for k in range(3):  # rayitas de dolor
@@ -151,6 +151,9 @@ def escena4(i):  # febrero: en el sofá + consejo
 
 
 BUCLE5 = 3.2
+PERO5 = 1.0
+PREG5 = 0.8
+CRUZ3 = 1.2
 
 
 def escena5(i):  # respuesta + pregunta + bucle
@@ -159,14 +162,14 @@ def escena5(i):  # respuesta + pregunta + bucle
     d = ImageDraw.Draw(img)
     if t < BUCLE5:
         calendario(d, "ENERO", marcas=(1, 2, 3), cruces=range(4, 13))
-        pegar(img, MIEDO if t < 1.0 else ORGULLO, 330, BASE, 0.8)
+        pegar(img, MIEDO if t < PERO5 else ORGULLO, 330, BASE, 0.8)
         texto(img, "C) ¡3 DÍAS!", Y - 130, tam=96, color=P.AMARILLO)
-        texto(img, "«Pero fueron intensos»" if t > 1.0 else "«¡¿QUÉ?!»", Y - 15, tam=56)
+        texto(img, "«Pero fueron intensos»" if t > PERO5 else "«¡¿QUÉ?!»", Y - 15, tam=56)
     else:  # bucle: llega marzo
         calendario(d, "MARZO", color=AZUL)
         pegar(img, FLEX, 330, BASE - 10 * abs(math.sin(t * 6)), 0.8)
         texto(img, "Marzo: «¡Este mes SÍ!»", Y - 110, tam=58, color=P.AMARILLO)
-    if t > 0.8:
+    if t > PREG5:
         cartel(d, 540, Y + 150, "¿Cuánto aguantas tú?", VERDE)
         cartel(d, 540, Y + 265, "¿A, B o C?", MORADO)
     return flash(img, i)
@@ -181,7 +184,7 @@ def audio(total, ruta):
     ding = "0.6*sin(2*PI*1320*t)*exp(-5*t)+0.4*sin(2*PI*1980*t)*exp(-7*t)"
     pum = "0.9*sin(2*PI*(55+120*exp(-t*25))*t)*exp(-t*9)"
     ini = [sum(dur for _, dur in ESCENAS[:k]) for k in range(len(ESCENAS))]
-    golpes = [ini[1] + m for m in MARCAS2] + [ini[2] + 1.2]
+    golpes = [ini[1] + m for m in MARCAS2] + [ini[2] + CRUZ3]
     md = int(ini[4] * 1000)
     ent = ["-i", "tmp_ritmo.wav", "-f", "lavfi", "-t", "0.8", "-i", f"aevalsrc={ding}:s=44100"]
     filtro = f"[0:a]volume={VOL_RITMO}[r];[1:a]adelay={md}|{md},volume=0.8,apad[b];"
@@ -206,9 +209,28 @@ if __name__ == "__main__":
         escena2(int(1.0 * FPS)).convert("RGB").save("prueba/2a.png")
         escena5(int(2.0 * FPS)).convert("RGB").save("prueba/5a.png")
         sys.exit()
+    VOZ = None
+    if len(sys.argv) > 1 and sys.argv[1] == "voz":
+        # Versión CON voz: audio/2026-12-28.mp3 (ElevenLabs «Antonio», hecha GRATIS por el dueño),
+        # acelerada a 1,25x. Cada escena dura lo que su frase (cortes en las pausas de la voz).
+        SALIDA, VOZ, VOL_RITMO = "videos/2026-12-28b.mp4", "audio/2026-12-28.mp3", 0.2
+        cortes = [0, 5.95, 11.50, 14.62, 21.17, 27.95]  # segundos en el audio original
+        dur = [(cortes[k + 1] - cortes[k]) / 1.25 for k in range(5)]
+        dur[-1] += 0.3
+        ESCENAS = [(f, d) for (f, _), d in zip(ESCENAS, dur)]
+        MARCAS2 = (0.4, 0.9, 1.5)
+        CRUZ3 = 0.6
+        CONSEJO4 = 1.9
+        PERO5, PREG5, BUCLE5 = 1.6, 2.8, 4.5
     os.makedirs("videos", exist_ok=True)
     total = sum(d for _, d in ESCENAS)
     audio(total, "tmp_audio.wav")
+    if VOZ:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "tmp_audio.wav", "-i", VOZ,
+                        "-filter_complex", "[1:a]atempo=1.25,aresample=44100,volume=1.0[v];"
+                        "[0:a][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                        "-map", "[a]", "-ac", "2", "tmp_audio2.wav"], check=True)
+        os.replace("tmp_audio2.wav", "tmp_audio.wav")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "tmp_audio.wav",
                           "-c:v", "libx264", "-crf", "21", "-preset", "veryfast", "-pix_fmt", "yuv420p",
