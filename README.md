@@ -52,3 +52,8 @@ Formatos que ayudan a la curiosidad (alternarlos para no repetir):
 - **Serie «Parte 1 / Parte 2»**: termina con la duda abierta y «Parte 2 mañana».
 
 Antes de renderizar, comprobar: ¿alguien que solo ve el primer segundo sabe ya cómo acaba? Si la respuesta es sí, cambiar el gancho.
+
+## Duración y tono (pedido del dueño, 30 dic 2026)
+- Cada vídeo dura **entre 25 y 30 segundos**.
+- Lo primero es que **entretenga y sea gracioso**: más gags, caras exageradas, golpes («¡PUM!»), giros absurdos y un buen remate. El consejo va, pero el humor manda.
+- 5-6 escenas, con algo nuevo cada 2-3 s (nada de escenas lentas para rellenar).
