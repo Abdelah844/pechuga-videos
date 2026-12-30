@@ -9,7 +9,7 @@
 #   6. ¿Cuál has cometido tú? ¿Uno, dos o tres? Parte dos, en el próximo vídeo.
 #   python3 video_2026-12-30b.py prueba  -> imágenes de prueba en prueba/
 #   python3 video_2026-12-30b.py         -> videos/2026-12-30b.mp4 (sin voz, ritmo a 0,5 + efectos)
-#   python3 video_2026-12-30b.py voz     -> videos/2026-12-30c.mp4 con audio/2026-12-30.mp3 (cortes en CORTES_VOZ)
+#   python3 video_2026-12-30b.py voz     -> videos/2026-12-30c.mp4 con audio/2026-12-30.mp3 a 1,45x (29,6 s)
 import math, os, subprocess, sys
 from PIL import Image, ImageDraw
 import personaje as P
@@ -94,7 +94,7 @@ def escena3(i):  # error 2: cambiar de rutina cada semana → no sabe ni dónde 
     d = ImageDraw.Draw(img)
     contador(d, 2)
     texto(img, "Cambiar de rutina cada semana", Y - 160, tam=60, color=P.AMARILLO)
-    k = min(int(t / 0.3), len(RUTINAS) - 1)
+    k = min(int(max(0, t - T.get("rut3", 0)) / 0.3), len(RUTINAS) - 1)
     giro = 0 if t < T["mareo3"] else 18 * math.sin(t * 9)
     pj = (NORMAL if t < T["mareo3"] else MIEDO).rotate(giro, expand=True, resample=Image.BICUBIC)
     pegar(img, pj, 330, BASE + 40, 0.8)
@@ -212,13 +212,25 @@ if __name__ == "__main__":
         sys.exit()
     VOZ = None
     if len(sys.argv) > 1 and sys.argv[1] == "voz":
+        # Voz de ElevenLabs «Antonio» (del dueño), 42,5 s, acelerada a 1,45x -> unos 29,5 s.
+        # Inicio de cada frase en el audio original (transcripción de vidIQ con tiempos por palabra).
         SALIDA, VOZ, VOL_RITMO = "videos/2026-12-30c.mp4", "audio/2026-12-30.mp3", 0.2
+        VEL = 1.45
+        cortes = [0, 6.62, 17.58, 27.04, 32.78, 36.70, 42.47]
+        dur = [(cortes[k + 1] - cortes[k]) / VEL for k in range(6)]
+        dur[-1] += 0.3
+        ESCENAS = [(f, d) for (f, _), d in zip(ESCENAS, dur)]
+        r = lambda seg, ini: (seg - ini) / VEL  # segundo del audio -> segundo dentro de la escena
+        T.update(todos1=r(3.98, 0), sello1=r(5.44, 0), cae2=r(11.94, 6.62), consejo2=r(13.74, 6.62),
+                 rut3=r(20.38, 17.58), mareo3=r(21.38, 17.58), donde3=r(23.22, 17.58),
+                 consejo3=r(24.80, 17.58), carga4=r(29.18, 27.04), consejo5=r(33.86, 32.78),
+                 alfombra5=1.9, preg6=0.2, bucle6=r(40.26, 36.70))
     os.makedirs("videos", exist_ok=True)
     total = sum(d for _, d in ESCENAS)
     audio(total, "tmp_audio.wav")
     if VOZ:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "tmp_audio.wav", "-i", VOZ,
-                        "-filter_complex", "[1:a]aresample=44100[v];"
+                        "-filter_complex", f"[1:a]atempo={VEL},aresample=44100[v];"
                         "[0:a][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
                         "-map", "[a]", "-ac", "2", "tmp_audio2.wav"], check=True)
         os.replace("tmp_audio2.wav", "tmp_audio.wav")
